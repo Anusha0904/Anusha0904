@@ -4,12 +4,12 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2800&pause=700&color=E0A494&center=true&vCenter=true&width=700&lines=Fresh+ISE+graduate+from+Bangalore;Built+an+AI+TB+screening+kit+on+a+Raspberry+Pi;Writes+Python%2C+SQL+and+Tableau+dashboards;Looking+for+an+entry-level+developer+or+analyst+role" alt="typing animation" />
 
-[![Portfolio](https://img.shields.io/badge/%F0%9F%9A%80_Interactive_Portfolio-Open_it-E0A494?style=for-the-badge&labelColor=1D1319)](https://YOUR-USERNAME.github.io)
-[![Resume](https://img.shields.io/badge/%F0%9F%93%84_Resume-Download-6CCDB5?style=for-the-badge&labelColor=1D1319)](https://YOUR-USERNAME.github.io/Anusha_S_Resume.pdf)
+[![Portfolio](https://img.shields.io/badge/%F0%9F%9A%80_Interactive_Portfolio-Open_it-E0A494?style=for-the-badge&labelColor=1D1319)](https://Anusha0904.github.io)
+[![Resume](https://img.shields.io/badge/%F0%9F%93%84_Resume-Download-6CCDB5?style=for-the-badge&labelColor=1D1319)](https://Anusha0904.github.io/Anusha_S_Resume.pdf)
 [![Email](https://img.shields.io/badge/Email-Say_hello-A0705F?style=for-the-badge&logo=gmail&logoColor=white)](mailto:anushas092004@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN-ID)
 
-![Views](https://komarev.com/ghpvc/?username=YOUR-USERNAME&label=Profile+views&color=E0A494&style=flat-square)
+![Views](https://komarev.com/ghpvc/?username=Anusha0904&label=Profile+views&color=E0A494&style=flat-square)
 ![Status](https://img.shields.io/badge/status-open_to_work-2EA44F?style=flat-square)
 ![Location](https://img.shields.io/badge/Bangalore-India-A0705F?style=flat-square)
 
@@ -168,7 +168,7 @@ flowchart LR
 - Classified coughs with a **CNN** and predicted from saliva data with a **Random Forest**
 - **Stack:** Python, Flask, HTML, CSS, JavaScript, MySQL, Raspberry Pi
 
-[📂 **Open the repository**](https://github.com/YOUR-USERNAME/YOUR-TB-REPO-NAME)
+[📂 **Open the repository**](https://github.com/Anusha0904/YOUR-TB-REPO-NAME)
 
 </details>
 
@@ -182,7 +182,7 @@ flowchart LR
 
 Cleaned and analysed admission data, then built **interactive Tableau dashboards** that show trends and category-wise distribution.
 
-**Tools:** Tableau, MS Excel &nbsp;|&nbsp; [📂 Repository](https://github.com/YOUR-USERNAME/YOUR-EDA-REPO-NAME)
+**Tools:** Tableau, MS Excel &nbsp;|&nbsp; [📂 Repository](https://github.com/Anusha0904/YOUR-EDA-REPO-NAME)
 
 </details>
 
@@ -192,7 +192,7 @@ Cleaned and analysed admission data, then built **interactive Tableau dashboards
 
 A **desktop application** with a graphical interface and **CRUD operations** to manage loan records.
 
-**Tools:** Python, Tkinter, MySQL &nbsp;|&nbsp; [📂 Repository](https://github.com/YOUR-USERNAME/YOUR-LOAN-REPO-NAME)
+**Tools:** Python, Tkinter, MySQL &nbsp;|&nbsp; [📂 Repository](https://github.com/Anusha0904/YOUR-LOAN-REPO-NAME)
 
 </details>
 
@@ -208,7 +208,7 @@ A **desktop application** with a graphical interface and **CRUD operations** to 
 | 🏦 **Banking System** | OOP: inheritance, encapsulation, polymorphism |
 | 🍕 **Domino's Ordering System** | OOP, exception handling, file handling, SQL connectivity |
 
-[📂 Repository](https://github.com/YOUR-USERNAME/YOUR-PYTHON-PORTFOLIO-REPO-NAME)
+[📂 Repository](https://github.com/Anusha0904/YOUR-PYTHON-PORTFOLIO-REPO-NAME)
 
 </details>
 
@@ -242,9 +242,9 @@ A **desktop application** with a graphical interface and **CRUD operations** to 
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR-USERNAME/YOUR-USERNAME/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YOUR-USERNAME/YOUR-USERNAME/output/github-snake.svg" />
-  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/YOUR-USERNAME/YOUR-USERNAME/output/github-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Anusha0904/Anusha0904/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Anusha0904/Anusha0904/output/github-snake.svg" />
+  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/Anusha0904/Anusha0904/output/github-snake.svg" />
 </picture>
 
 </div>
@@ -255,12 +255,12 @@ A **desktop application** with a graphical interface and **CRUD operations** to 
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR-USERNAME&show_icons=true&hide_border=true&bg_color=1D1319&title_color=E0A494&icon_color=E0A494&text_color=F6E7E2" alt="stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-USERNAME&layout=compact&hide_border=true&bg_color=1D1319&title_color=E0A494&text_color=F6E7E2" alt="top languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Anusha0904&show_icons=true&hide_border=true&bg_color=1D1319&title_color=E0A494&icon_color=E0A494&text_color=F6E7E2" alt="stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anusha0904&layout=compact&hide_border=true&bg_color=1D1319&title_color=E0A494&text_color=F6E7E2" alt="top languages" />
 
-<img src="https://streak-stats.demolab.com?user=YOUR-USERNAME&hide_border=true&background=1D1319&ring=E0A494&fire=E0A494&currStreakLabel=F6E7E2&sideLabels=F6E7E2&currStreakNum=F6E7E2&sideNums=F6E7E2&dates=B79EA4" alt="streak" />
+<img src="https://streak-stats.demolab.com?user=Anusha0904&hide_border=true&background=1D1319&ring=E0A494&fire=E0A494&currStreakLabel=F6E7E2&sideLabels=F6E7E2&currStreakNum=F6E7E2&sideNums=F6E7E2&dates=B79EA4" alt="streak" />
 
-<img src="https://github-profile-trophy.vercel.app/?username=YOUR-USERNAME&theme=darkhub&no-frame=true&row=1&column=6" alt="trophies" />
+<img src="https://github-profile-trophy.vercel.app/?username=Anusha0904&theme=darkhub&no-frame=true&row=1&column=6" alt="trophies" />
 
 </div>
 
@@ -284,7 +284,7 @@ A **desktop application** with a graphical interface and **CRUD operations** to 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=1200&color=6CCDB5&center=true&vCenter=true&width=620&lines=I+reply+to+every+recruiter+message;Email+me%3A+anushas092004%40gmail.com" alt="contact typing animation" />
 
 [![Email](https://img.shields.io/badge/Email-anushas092004%40gmail.com-A0705F?style=for-the-badge&logo=gmail&logoColor=white)](mailto:anushas092004@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Open-E0A494?style=for-the-badge&labelColor=1D1319)](https://YOUR-USERNAME.github.io)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Open-E0A494?style=for-the-badge&labelColor=1D1319)](https://Anusha0904.github.io)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=A0705F&section=footer" width="100%" alt="footer wave" />
 
